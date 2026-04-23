@@ -1,0 +1,9 @@
+# Test files
+test_*
+*.out
+*.txt
+
+# Compiled files
+*.o
+*.exe
+a.out
